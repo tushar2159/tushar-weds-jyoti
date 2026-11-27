@@ -353,17 +353,8 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
 
 <section class="band" id="rsvp">
   <div class="wrap reveal">
-    <h2 data-en="Will you join us?">आपण येणार का?</h2>
-    <p class="lead" data-en="Let the family know on WhatsApp — it helps us plan.">व्हॉट्सॲपवर कळवा, म्हणजे नियोजन सोपे होईल.</p>
-    <form id="f">
-      <label for="nm" data-en="Your name">आपले नाव</label><input id="nm" required autocomplete="name">
-      <label for="at" data-en="Attending?">उपस्थिती</label>
-      <select id="at"><option value="yes" data-en="Yes, we’ll be there">होय, नक्की येणार</option><option value="no" data-en="Sorry, can’t make it">माफ करा, येऊ शकणार नाही</option></select>
-      <label for="ct" data-en="Number of guests">पाहुण्यांची संख्या</label><input id="ct" type="number" min="1" max="30" value="2" inputmode="numeric">
-      <label for="ms" data-en="Blessings for the couple (optional)">वधू-वरांसाठी शुभेच्छा (ऐच्छिक)</label><textarea id="ms" rows="3"></textarea>
-      <button class="btn" type="submit" data-en="Send on WhatsApp">व्हॉट्सॲपवर पाठवा</button>
-    </form>
-    <p class="note"><span data-en="Your message goes to">आपला संदेश जाईल:</span> <b id="rnum">+91 94230 33441</b></p>
+    <h2 data-en="Share the invitation">निमंत्रण शेअर करा</h2>
+    <p class="lead" data-en="Send the invitation to your family and friends.">आपल्या नातेवाईक व मित्रांना निमंत्रण पाठवा.</p>
 
     <div class="share">
       <div><h3 data-en="Groom’s side link">वर पक्षाची लिंक</h3><div class="btns"><a class="btn" id="wG" href="#" data-en="Share on WhatsApp">व्हॉट्सॲपवर शेअर</a><button class="btn alt" id="cG" type="button" data-en="Copy link">लिंक कॉपी</button></div></div>
@@ -402,8 +393,7 @@ let side='groom',en=false;
 function setSide(s){side=s==='bride'?'bride':'groom';
   document.body.classList.toggle('s-bride',side==='bride');document.body.classList.toggle('s-groom',side==='groom');
   $('bG').setAttribute('aria-pressed',side==='groom');$('bB').setAttribute('aria-pressed',side==='bride');
-  $('fG').classList.toggle('me',side==='groom');$('fB').classList.toggle('me',side==='bride');
-  $('rnum').textContent=SIDES[side].show;}
+  $('fG').classList.toggle('me',side==='groom');$('fB').classList.toggle('me',side==='bride');}
 const fromHash=()=>setSide(location.hash.replace('#',''));
 fromHash();addEventListener('hashchange',()=>{if(/^#(bride|groom)$/.test(location.hash))fromHash()});
 $('bG').onclick=()=>{try{history.replaceState(null,'','#groom')}catch(e){}setSide('groom');burst(innerWidth/2,40,30)};
@@ -498,12 +488,6 @@ tick();setInterval(tick,1000);
 
 /* ---- calendar ---- */
 $('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Tushar & Jyoti — Shubh Vivah')+'&dates=20261221T063000Z/20261221T113000Z&details='+encodeURIComponent('Haldi 12:00 pm, Wedding muhurat 2:43 pm IST')+'&location='+encodeURIComponent('Shetkari Bhavan, Gondavale Bk., Man, Satara');
-
-/* ---- RSVP ---- */
-$('f').addEventListener('submit',e=>{e.preventDefault();const yes=$('at').value==='yes',name=$('nm').value.trim();
-  let msg=`नमस्कार! ${name} — तुषार & ज्योती यांच्या विवाहासाठी: ${yes?`येणार ✅ (${$('ct').value} जण)`:'येऊ शकणार नाही 🙏'}`;
-  if($('ms').value.trim())msg+=`\nशुभेच्छा: ${$('ms').value.trim()}`;
-  location.href='https://wa.me/'+SIDES[side].num+'?text='+encodeURIComponent(msg)});
 
 /* ---- share links ---- */
 const base=location.href.split('#')[0];
