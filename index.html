@@ -130,6 +130,15 @@ h2{font-size:clamp(32px,6.4vw,50px);line-height:1.1;margin:0 0 .3em;color:var(--
 .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:26px;background:linear-gradient(135deg,var(--gold2),var(--gold) 45%,var(--gold3));color:#3a0610;text-decoration:none;font:600 16px Mukta,sans-serif;border:0;cursor:pointer;box-shadow:0 8px 24px -8px #f39a12aa;transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}.btn.alt{background:transparent;color:var(--gold2);border:1px solid var(--gold);box-shadow:none}
+/* personal note */
+.letter{max-width:640px;margin:auto;padding:clamp(30px,6vw,48px) clamp(20px,5vw,44px);border-radius:22px;background:linear-gradient(160deg,#2b0a15ee,#1a050cee);border:1px solid #e8b84a66;box-shadow:0 30px 60px -30px #000;text-align:center}
+.letter p{color:#f0d6a8;margin:0 0 14px;line-height:1.75}
+.letter .hello{font-size:clamp(28px,6vw,40px);margin:0 0 4px;line-height:1.2}
+.letter .ag{font:400 clamp(19px,4vw,23px) "Tiro Devanagari Marathi",serif;color:var(--gold2);margin-bottom:20px}
+.letter .em{color:var(--ink);font-weight:600}
+.aher{margin-top:22px;padding:18px;border-radius:16px;border:1px dashed var(--gold);background:#e8b84a14}
+.aher b{display:block;font:400 clamp(21px,4.6vw,27px) "Tiro Devanagari Marathi",serif;color:var(--gold2)}
+.aher span{display:block;margin-top:4px;color:var(--rose);font-weight:600}
 /* journey */
 .jr{list-style:none;padding:0;margin:30px auto 0;max-width:560px;position:relative;text-align:start;display:grid;gap:18px}
 .jr::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:2px;background:linear-gradient(var(--gold),var(--rose),var(--gold))}
@@ -255,6 +264,18 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
   </div>
 </section>
 
+<section class="band" id="note" style="padding-top:0">
+  <div class="wrap reveal">
+    <div class="letter">
+      <p class="hello disp shine" data-en="Warm greetings 🙏">🙏 सस्नेह नमस्कार 🙏</p>
+      <p class="ag" data-en="A heartfelt invitation to you all">आपणास सर्वांना आग्रहाचे निमंत्रण</p>
+      <p data-en="As time does not allow us to meet each of you in person to hand over the patrika, we are sending our wedding invitation by WhatsApp and phone call. Please accept this invitation, and do come to the wedding with your whole family. Even though we could not invite you in person, our invitation is just as heartfelt as our eagerness to welcome you.">वेळेअभावी व्यक्तिशः भेटून पत्रिका देणे शक्य होत नसल्याने, व्हॉट्सॲप आणि फोन कॉल द्वारे सर्वांना लग्नपत्रिका पाठवत आहोत, तरी आपण सदर निमंत्रण पत्रिकेचा स्वीकार करावा आणि लग्नाला सहकुटुंब सहपरिवार अगत्य येणे करावे. प्रत्यक्ष भेटून जरी निमंत्रण देणे शक्य झाले नाही, तरीही निमंत्रणाचा आग्रह तेवढाच आहे जेवढी तुमच्या आगमनाची उत्सुकता.</p>
+      <p class="em" data-en="Please be present with your family and bless the bride and groom.">आपण सहपरिवार उपस्थित राहून वधू-वरांना शुभाशीर्वाद द्यावेत, ही नम्र विनंती.</p>
+      <div class="aher"><b data-en="Your presence is the most precious gift">आपली उपस्थिती हाच मोलाचा आहेर</b><span data-en="Kindly note: aher and gifts will not be accepted.">कृपया आहेर व भेटवस्तू स्वीकारले जाणार नाहीत.</span></div>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="events">
   <div class="wrap reveal">
     <h2 data-en="Our journey">आमचा प्रवास</h2>
@@ -324,7 +345,7 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
     </div>
     <div class="know">
       <div><h3 data-en="Arrive early">वेळेत यावे</h3><p data-en="Haldi begins at 12 noon; the muhurat is at 2:43 pm sharp.">हळदी दुपारी १२ वाजता; शुभमुहूर्त दुपारी २:४३ वाजता.</p></div>
-      <div data-side="groom"><h3 data-en="No gifts, please">आहेर नको</h3><p data-en="Your presence and blessings are our gift.">आपली उपस्थिती व आशीर्वाद हाच आमचा आहेर.</p></div>
+      <div><h3 data-en="No gifts, please">आहेर नको</h3><p data-en="Your presence is the most precious gift. Aher and gifts will not be accepted.">आपली उपस्थिती हाच मोलाचा आहेर. कृपया आहेर व भेटवस्तू स्वीकारले जाणार नाहीत.</p></div>
       <div><h3 data-en="Contact">संपर्क</h3><p><span data-side="groom"><a href="tel:+919423033441" style="color:inherit">+91 94230 33441</a> · <span data-en="Katkar family">काटकर परिवार</span></span><span data-side="bride"><a href="tel:+919769058686" style="color:inherit">+91 97690 58686</a> · <span data-en="Phadtare family">फडतरे परिवार</span></span></p></div>
     </div>
   </div>
@@ -487,7 +508,7 @@ $('f').addEventListener('submit',e=>{e.preventDefault();const yes=$('at').value=
 /* ---- share links ---- */
 const base=location.href.split('#')[0];
 const link=s=>base+'#'+s;
-const wmsg=s=>encodeURIComponent('॥ शुभविवाह ॥\nतुषार ❤ ज्योती\nसोमवार, २१ डिसेंबर २०२६ · दुपारी २:४३\nशेतकरी भवन, गोंदवले बु., सातारा\n\nनिमंत्रण पहा: '+link(s));
+const wmsg=s=>encodeURIComponent('🙏 सस्नेह नमस्कार 🙏\nआपणास सर्वांना आग्रहाचे निमंत्रण\n\n॥ शुभविवाह ॥\n'+(s==='bride'?'ज्योती ❤ तुषार':'तुषार ❤ ज्योती')+'\nसोमवार, २१ डिसेंबर २०२६ · दुपारी २:४३\nशेतकरी भवन, गोंदवले बु., ता. माण, जि. सातारा\n\nवेळेअभावी व्यक्तिशः भेटून पत्रिका देणे शक्य होत नसल्याने, व्हॉट्सॲप आणि फोन कॉल द्वारे सर्वांना लग्नपत्रिका पाठवत आहोत, तरी आपण सदर निमंत्रण पत्रिकेचा स्वीकार करावा आणि लग्नाला सहकुटुंब सहपरिवार अगत्य येणे करावे. प्रत्यक्ष भेटून जरी निमंत्रण देणे शक्य झाले नाही, तरीही निमंत्रणाचा आग्रह तेवढाच आहे जेवढी तुमच्या आगमनाची उत्सुकता.\n\n*आपण सहपरिवार उपस्थित राहून वधू-वरांना शुभाशीर्वाद द्यावेत, ही नम्र विनंती.*\n\n*आपली उपस्थिती हाच मोलाचा आहेर.*\n*कृपया आहेर व भेटवस्तू स्वीकारले जाणार नाहीत.*\n\nनिमंत्रण पत्रिका पहा 👇\n'+link(s));
 $('wG').href='https://wa.me/?text='+wmsg('groom');$('wB').href='https://wa.me/?text='+wmsg('bride');
 const toast=m=>{$('toast').textContent=m;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1800)};
 const copy=s=>async()=>{try{await navigator.clipboard.writeText(link(s));toast(en?'Link copied':'लिंक कॉपी झाली')}catch(e){toast(link(s))}};
