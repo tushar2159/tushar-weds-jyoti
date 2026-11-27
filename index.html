@@ -7,7 +7,9 @@
 <meta name="description" content="तुषार ❤ ज्योती · शुभविवाह · सोमवार, २१ डिसेंबर २०२६ · शेतकरी भवन, गोंदवले बु.">
 <meta property="og:title" content="तुषार ❤ ज्योती · शुभविवाह">
 <meta property="og:description" content="सोमवार, २१ डिसेंबर २०२६ · दुपारी २:४३ · शेतकरी भवन, गोंदवले बु., सातारा">
-<meta property="og:image" content="couple.jpg">
+<meta property="og:image" content="https://tushar2159.github.io/tushar-weds-jyoti/couple.jpg">
+<meta property="og:url" content="https://tushar2159.github.io/tushar-weds-jyoti/">
+<meta name="theme-color" content="#16040c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
@@ -33,24 +35,35 @@ main,header,footer{position:relative;z-index:2}
 [data-side]{display:none}body.s-bride [data-side=bride],body.s-groom [data-side=groom]{display:revert}
 body.s-bride .pair{flex-direction:column-reverse}body.s-bride #fB{order:-1}
 /* ---------- gate intro ---------- */
-.gate{position:fixed;inset:0;z-index:50;perspective:1600px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:30px;padding-bottom:max(12vh,60px);background:#0e0207;transition:background 1.6s .6s,visibility 0s 2.4s}
+.gate{position:fixed;inset:0;z-index:50;perspective:1600px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(28px,6vh,56px);background:#0e0207;transition:background 1.6s .6s,visibility 0s 2.4s}
 .door{position:absolute;top:0;bottom:0;width:50%;background:
  repeating-linear-gradient(0deg,#0000 0 58px,#e8b84a33 58px 60px),
  linear-gradient(90deg,#4a0915,#7a1020 50%,#4a0915);
  border:3px solid var(--gold);box-shadow:inset 0 0 0 10px #4a0915,inset 0 0 0 12px #e8b84a99,inset 0 0 80px #000a;transition:transform 2s cubic-bezier(.6,.05,.25,1);backface-visibility:hidden}
 .door.l{left:0;transform-origin:left center;border-right-width:1.5px}.door.r{right:0;transform-origin:right center;border-left-width:1.5px}
 .door i{position:absolute;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c4,var(--gold) 50%,var(--gold3));box-shadow:0 2px 4px #000a}
-.pic{position:absolute;top:max(14vh,70px);left:50%;translate:-50% 0;width:min(36vw,190px);aspect-ratio:1;border-radius:50%;padding:5px;background:conic-gradient(from var(--a,0deg),var(--gold3),var(--gold2),var(--mari),var(--gold),var(--gold3));animation:ring 6s linear infinite;box-shadow:0 0 0 6px #4a0915,0 0 0 8px #e8b84a99,0 0 40px #f39a1277}
-.pic img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid #4a0915}
-.pic small{position:absolute;left:50%;bottom:-38px;translate:-50% 0;white-space:nowrap;color:var(--gold2);font:400 20px "Tiro Devanagari Marathi",serif}
 .gate.open{background:#0e020700;visibility:hidden}.gate.open .door.l{transform:rotateY(-108deg)}.gate.open .door.r{transform:rotateY(108deg)}
-.gate.open .seal,.gate.open .gtext{opacity:0;transform:scale(.6)}
-.gtext{position:relative;z-index:3;text-align:center;background:#2a0814cc;border:1px solid #e8b84a66;border-radius:18px;padding:14px 22px;color:var(--gold2);transition:.6s;padding:0 16px}
-.gtext p{margin:0;font-size:16px;color:var(--gold2)}
-.gtext .disp{font-size:clamp(30px,7vw,46px);line-height:1.1;margin:.2em 0}
+.gate.open .seal,.gate.open .cine,.gate.open .vig,.gate.open .flare{opacity:0;transform:scale(.85);transition:.7s;animation:none}
+.door{filter:brightness(.55)}
+.vig{position:absolute;inset:0;z-index:2;background:radial-gradient(ellipse at 50% 45%,#0000 20%,#0b0105ee 75%);pointer-events:none}
+.flare{position:absolute;left:50%;top:44%;z-index:3;width:140vw;height:2px;translate:-50% 0;background:linear-gradient(90deg,#0000,#ffd36b55 30%,#fff 50%,#ffd36b55 70%,#0000);box-shadow:0 0 30px 6px #ffb34755;opacity:0;animation:flare 2.6s 1.2s ease-out forwards;pointer-events:none}
+@keyframes flare{0%{opacity:0;scale:.1 1}35%{opacity:1;scale:1 1}100%{opacity:.25;scale:1.1 1}}
+.cine{position:relative;z-index:4;text-align:center;padding:0 16px}
+.cine .pre{margin:0 0 18px;color:var(--gold);font:400 clamp(15px,3.6vw,19px) "Tiro Devanagari Marathi",serif;opacity:0;animation:rise 1.4s .3s ease-out forwards}
+.cn{margin:0;display:flex;flex-direction:column;align-items:center;font-weight:400;line-height:1.02}
+body.s-bride .cn{flex-direction:column-reverse}
+.cn .w{font:400 clamp(64px,19vw,150px)/1.05 "Tiro Devanagari Marathi",serif;padding:0 .1em;background:linear-gradient(100deg,#8a5a14 15%,#ffe3a1 40%,#fff 50%,#ffe3a1 60%,#8a5a14 85%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px #f39a1255);opacity:0;animation:cine 2.2s cubic-bezier(.2,.7,.2,1) forwards,shine 6s 3s linear infinite}
+.cn .w1{animation-delay:.9s,3.2s}.cn .w2{animation-delay:1.9s,3.2s}
+body.s-bride .cn .w1{animation-delay:1.9s,3.2s}body.s-bride .cn .w2{animation-delay:.9s,3.2s}
+.amp2{font:italic 500 clamp(30px,8vw,56px)/1 "Cormorant Garamond",serif;color:var(--rose);opacity:0;animation:rise 1.2s 1.6s ease-out forwards;margin:.05em 0}
+.cine .sub{margin:20px 0 0;color:var(--gold2);font:400 clamp(17px,4.2vw,24px) "Tiro Devanagari Marathi",serif;opacity:0;animation:rise 1.4s 2.9s ease-out forwards}
+.cine .sub span{color:var(--rose);margin:0 .3em}
+.seal{opacity:0;animation:rise 1s 3.4s ease-out forwards,pulse 2.4s 4.4s ease-in-out infinite}
+@keyframes cine{0%{opacity:0;filter:blur(22px);transform:scale(1.35) translateY(10px)}60%{opacity:1}100%{opacity:1;filter:blur(0) drop-shadow(0 0 18px #f39a1255);transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .seal{position:relative;z-index:3;width:132px;height:132px;border-radius:50%;border:0;cursor:pointer;
  background:radial-gradient(circle at 38% 32%,#d33a4c,#8a1022 55%,#5a0a17);color:var(--gold2);
- box-shadow:0 0 0 6px #e8b84a,0 0 0 9px #5a0a17,0 0 50px 10px #f39a1288,0 14px 30px #000c;transition:.6s;animation:pulse 2.4s ease-in-out infinite}
+ box-shadow:0 0 0 6px #e8b84a,0 0 0 9px #5a0a17,0 0 50px 10px #f39a1288,0 14px 30px #000c;transition:.6s}
 .seal b{display:block;font:400 34px/1 "Tiro Devanagari Marathi",serif}.seal span{display:block;font:600 13px Mukta,sans-serif;margin-top:6px;letter-spacing:.02em}
 .seal:focus-visible{outline:3px solid var(--gold2);outline-offset:10px}
 @keyframes pulse{50%{box-shadow:0 0 0 6px #e8b84a,0 0 0 9px #5a0a17,0 0 80px 22px #f39a12aa,0 14px 30px #000c}}
@@ -63,7 +76,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 /* ---------- hero ---------- */
 .hero{min-height:100svh;display:grid;place-items:center;padding:110px 16px 60px;position:relative;overflow:hidden;text-align:center}
 .toran{position:absolute;top:0;left:0;width:100%;height:120px;pointer-events:none;z-index:3;filter:drop-shadow(0 6px 8px #0008)}
-.stage{position:relative;width:min(86vw,420px);aspect-ratio:3/4;margin:10px auto 0}
+.stage{position:relative;transform-style:preserve-3d;transition:transform .3s ease-out;width:min(86vw,420px);aspect-ratio:3/4;margin:10px auto 0}
 .mandala{position:absolute;left:50%;top:50%;width:175%;aspect-ratio:1;translate:-50% -50%;animation:spin 90s linear infinite;opacity:.55;pointer-events:none}
 .mandala.m2{width:135%;animation-duration:60s;animation-direction:reverse;opacity:.4}
 @keyframes spin{to{rotate:360deg}}
@@ -117,6 +130,23 @@ h2{font-size:clamp(32px,6.4vw,50px);line-height:1.1;margin:0 0 .3em;color:var(--
 .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:26px;background:linear-gradient(135deg,var(--gold2),var(--gold) 45%,var(--gold3));color:#3a0610;text-decoration:none;font:600 16px Mukta,sans-serif;border:0;cursor:pointer;box-shadow:0 8px 24px -8px #f39a12aa;transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}.btn.alt{background:transparent;color:var(--gold2);border:1px solid var(--gold);box-shadow:none}
+/* journey */
+.jr{list-style:none;padding:0;margin:30px auto 0;max-width:560px;position:relative;text-align:start;display:grid;gap:18px}
+.jr::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:2px;background:linear-gradient(var(--gold),var(--rose),var(--gold))}
+.jr li{display:grid;grid-template-columns:24px 1fr;gap:16px;align-items:start}
+.jr .dot{width:24px;height:24px;margin-top:28px;border-radius:50%;background:#2a0814;border:2px solid var(--gold);box-shadow:0 0 14px #f39a1288;position:relative;z-index:1}
+.jr .done .dot{background:radial-gradient(var(--gold2),var(--gold))}
+/* gallery */
+.gal{display:flex;gap:16px;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;padding-bottom:6px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 100%;scroll-snap-align:center;margin:0;min-width:0}
+.gal img{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain;border-radius:20px;border:1.5px solid var(--gold);background:#0b0105;box-shadow:0 30px 60px -30px #000}
+.gal figcaption{margin-top:10px;color:var(--gold2);font-family:"Tiro Devanagari Marathi",serif;font-size:19px}
+#gp,#gn{min-width:48px;font-size:24px;padding:0}
+/* blessing */
+.bd{margin:26px auto 0;display:grid;place-items:center;width:140px;height:140px;border-radius:50%;border:1px solid #e8b84a88;background:radial-gradient(#5a0a17,#2a0814 70%);cursor:pointer;box-shadow:0 0 50px -10px #f39a12aa;transition:transform .2s}
+.bd:active{transform:scale(.94)}
+.diya.big{scale:1.6;translate:0 6px}
 /* countdown */
 .cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2.4vw,18px);max-width:560px;margin:28px auto 0}
 .cd div{padding:18px 4px 14px;border-radius:18px;background:linear-gradient(#ffffff12,#ffffff04);border:1px solid #e8b84a55;box-shadow:inset 0 1px 0 #fff2,0 10px 30px -10px #000}
@@ -163,15 +193,14 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
 <body class="s-groom lock">
 
 <div class="gate" id="gate">
-  <div class="door l"><i style="right:22px;top:58%"></i>
-    <div class="pic" data-side="groom"><img src="tushar.jpg" alt="Tushar"><small>तुषार</small></div>
-    <div class="pic" data-side="bride"><img src="jyoti.jpg" alt="Jyoti"><small>ज्योती</small></div></div>
-  <div class="door r"><i style="left:22px;top:58%"></i>
-    <div class="pic" data-side="groom"><img src="jyoti.jpg" alt="Jyoti"><small>ज्योती</small></div>
-    <div class="pic" data-side="bride"><img src="tushar.jpg" alt="Tushar"><small>तुषार</small></div></div>
-  <div class="gtext">
-    <p data-en="You are invited to the wedding of">आपणांस सस्नेह निमंत्रण</p>
-    <div class="disp shine"><span data-side="groom">तुषार ❤ ज्योती</span><span data-side="bride">ज्योती ❤ तुषार</span></div>
+  <div class="door l"><i style="right:22px;top:80%"></i></div>
+  <div class="door r"><i style="left:22px;top:80%"></i></div>
+  <div class="vig" aria-hidden="true"></div>
+  <div class="flare" aria-hidden="true"></div>
+  <div class="cine">
+    <p class="pre">॥ श्री गणेशाय नमः ॥</p>
+    <div class="cn" role="heading" aria-level="1"><span class="w w1">तुषार</span><span class="amp2">&amp;</span><span class="w w2">ज्योती</span></div>
+    <p class="sub">शुभविवाह <span>·</span> २१ । १२ । २०२६</p>
   </div>
   <button class="seal" id="open" aria-label="Open the invitation"><b>शुभ</b><span data-en="Tap to open">उघडा</span></button>
 </div>
@@ -228,14 +257,25 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
 
 <section class="band" id="events">
   <div class="wrap reveal">
-    <h2 data-en="Wedding celebrations">मंगल कार्यक्रम</h2>
+    <h2 data-en="Our journey">आमचा प्रवास</h2>
     <svg class="orn" viewBox="0 0 220 22" aria-hidden="true"><path d="M0 11H88M132 11H220" stroke="#e8b84a"/><path d="M110 1l10 10-10 10-10-10z" fill="#e8b84a"/><circle cx="92" cy="11" r="3" fill="#f39a12"/><circle cx="128" cy="11" r="3" fill="#f39a12"/></svg>
-    <p class="lead" data-en="Monday, 21 December 2026 · Shetkari Bhavan, Gondavale Bk.">सोमवार, २१ डिसेंबर २०२६ · शेतकरी भवन, गोंदवले बु.</p>
-    <div class="events">
-      <div class="ev h"><div class="t">12:00<small data-en="noon">दुपारी</small></div><h3 data-en="Haldi ceremony">हळदी समारंभ</h3><p data-en="At the wedding venue.">विवाहस्थळी</p></div>
-      <div class="ev v"><div class="t">2:43<small data-en="pm · muhurat">दुपारी · शुभमुहूर्त</small></div><h3 data-en="Shubh Vivah">शुभविवाह</h3><p data-en="Please be seated a little before the muhurat.">कृपया मुहूर्तापूर्वी उपस्थित राहावे.</p></div>
-    </div>
+    <ol class="jr">
+      <li class="done"><span class="dot"></span><div class="ev"><div class="t">15 <small data-en="Nov 2026">नोव्हें. २०२६</small></div><h3 data-en="Engagement">साखरपुडा</h3><p data-en="Krishna Koyna Hall, Nidhal">कृष्णा कोयना हॉल, निढळ</p></div></li>
+      <li><span class="dot"></span><div class="ev h"><div class="t">12:00<small data-en="noon · 21 Dec">दुपारी · २१ डिसें.</small></div><h3 data-en="Haldi ceremony">हळदी समारंभ</h3><p data-en="At the wedding venue.">विवाहस्थळी</p></div></li>
+      <li><span class="dot"></span><div class="ev v"><div class="t">2:43<small data-en="pm · muhurat">दुपारी · शुभमुहूर्त</small></div><h3 data-en="Shubh Vivah">शुभविवाह</h3><p data-en="Please be seated a little before the muhurat.">कृपया मुहूर्तापूर्वी उपस्थित राहावे.</p></div></li>
+    </ol>
     <div class="btns"><a class="btn" id="cal" href="#" data-en="Add to Google Calendar">कॅलेंडरमध्ये जोडा</a></div>
+  </div>
+</section>
+
+<section class="band" id="gallery" style="padding-top:0">
+  <div class="wrap reveal">
+    <h2 data-en="Moments">आमचे क्षण</h2>
+    <div class="gal" id="gal" tabindex="0" aria-label="Photo gallery">
+      <figure><img src="engagement.jpg" alt="Tushar and Jyoti at their engagement" width="1400" height="966" loading="lazy"><figcaption data-en="Engagement · 15 Nov 2026">साखरपुडा · १५ नोव्हें. २०२६</figcaption></figure>
+      <figure><img src="couple.jpg" alt="Tushar and Jyoti" width="900" height="1200" loading="lazy"><figcaption data-en="Together">सोबत</figcaption></figure>
+    </div>
+    <div class="btns"><button class="btn alt" id="gp" type="button" aria-label="Previous photo">‹</button><button class="btn alt" id="gn" type="button" aria-label="Next photo">›</button></div>
   </div>
 </section>
 
@@ -308,6 +348,14 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
       <div><h3 data-en="Groom’s side link">वर पक्षाची लिंक</h3><div class="btns"><a class="btn" id="wG" href="#" data-en="Share on WhatsApp">व्हॉट्सॲपवर शेअर</a><button class="btn alt" id="cG" type="button" data-en="Copy link">लिंक कॉपी</button></div></div>
       <div><h3 data-en="Bride’s side link">वधू पक्षाची लिंक</h3><div class="btns"><a class="btn" id="wB" href="#" data-en="Share on WhatsApp">व्हॉट्सॲपवर शेअर</a><button class="btn alt" id="cB" type="button" data-en="Copy link">लिंक कॉपी</button></div></div>
     </div>
+  </div>
+</section>
+<section class="band" id="bless" style="padding-top:0">
+  <div class="wrap reveal">
+    <h2 data-en="Send your blessings">आशीर्वाद द्या</h2>
+    <p class="lead" data-en="Tap the diya to shower the couple with blessings.">दिवा टॅप करा आणि वधू-वरांवर आशीर्वादाचा वर्षाव करा.</p>
+    <button class="bd" id="bless-btn" type="button" aria-label="Send blessings"><span class="diya big"></span></button>
+    <p class="note" id="bcount" aria-live="polite"></p>
   </div>
 </section>
 </main>
@@ -389,9 +437,33 @@ function petals(n,delay){if(RM)return;for(let i=0;i<n;i++)setTimeout(()=>{const 
   p.style.animationDuration=(4+Math.random()*4)+'s';p.style.background=['#f39a12','#ffc21a','#ff6f91','#e8384f'][i%4];p.style.scale=.7+Math.random()*.6;
   document.body.appendChild(p);setTimeout(()=>p.remove(),9000)},delay+i*90)}
 
+/* ---- fireworks ---- */
+function firework(x,y){if(RM)return;const c=COLS[Math.random()*4|0],n=60;
+  for(let i=0;i<n;i++){const a=i/n*Math.PI*2,v=2.2+Math.random()*2.6;
+    P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,r:1.2+Math.random()*1.6,life:1,decay:.011+Math.random()*.008,tw:0,c,g:.035})}}
+function show(k){for(let i=0;i<k;i++)setTimeout(()=>firework(W*(.2+Math.random()*.6),H*(.15+Math.random()*.3)),i*420)}
+
+/* ---- 3D tilt on the photo ---- */
+{const st=document.querySelector('.stage');if(st&&!RM){
+  addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=st.getBoundingClientRect();
+    const dx=(e.clientX-(r.left+r.width/2))/innerWidth,dy=(e.clientY-(r.top+r.height/2))/innerHeight;
+    st.style.transform=`perspective(900px) rotateY(${dx*14}deg) rotateX(${-dy*10}deg)`},{passive:true});
+  addEventListener('deviceorientation',e=>{if(e.gamma==null)return;
+    st.style.transform=`perspective(900px) rotateY(${Math.max(-12,Math.min(12,e.gamma/3))}deg) rotateX(${Math.max(-8,Math.min(8,(e.beta-45)/4))}deg)`},{passive:true})}}
+
+/* ---- gallery ---- */
+{const g=$('gal'),go=d=>g.scrollBy({left:d*g.clientWidth,behavior:'smooth'});
+  $('gp').onclick=()=>go(-1);$('gn').onclick=()=>go(1);
+  g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)})}
+
+/* ---- blessings ---- */
+{let n=0;$('bless-btn').onclick=e=>{n++;const r=e.currentTarget.getBoundingClientRect();
+  burst(r.left+r.width/2,r.top+r.height/2,40);show(3);petals(24,0);
+  $('bcount').textContent=en?`Thank you for your blessings 🙏 (×${n})`:`आपल्या आशीर्वादाबद्दल धन्यवाद 🙏 (×${n})`}}
+
 /* ---- gate ---- */
 $('open').onclick=()=>{$('gate').classList.add('open');document.body.classList.remove('lock');
-  burst(innerWidth/2,innerHeight/2,90);petals(40,500);setTimeout(()=>$('gate').remove(),2600)};
+  burst(innerWidth/2,innerHeight/2,90);petals(40,500);setTimeout(()=>show(6),900);setTimeout(()=>$('gate').remove(),2600)};
 
 /* ---- reveal ---- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
