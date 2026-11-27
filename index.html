@@ -271,7 +271,6 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
       <p class="ag" data-en="A heartfelt invitation to you all">आपणास सर्वांना आग्रहाचे निमंत्रण</p>
       <p data-en="As time does not allow us to meet each of you in person to hand over the patrika, we are sending our wedding invitation by WhatsApp and phone call. Please accept this invitation, and do come to the wedding with your whole family. Even though we could not invite you in person, our invitation is just as heartfelt as our eagerness to welcome you.">वेळेअभावी व्यक्तिशः भेटून पत्रिका देणे शक्य होत नसल्याने, व्हॉट्सॲप आणि फोन कॉल द्वारे सर्वांना लग्नपत्रिका पाठवत आहोत, तरी आपण सदर निमंत्रण पत्रिकेचा स्वीकार करावा आणि लग्नाला सहकुटुंब सहपरिवार अगत्य येणे करावे. प्रत्यक्ष भेटून जरी निमंत्रण देणे शक्य झाले नाही, तरीही निमंत्रणाचा आग्रह तेवढाच आहे जेवढी तुमच्या आगमनाची उत्सुकता.</p>
       <p class="em" data-en="Please be present with your family and bless the bride and groom.">आपण सहपरिवार उपस्थित राहून वधू-वरांना शुभाशीर्वाद द्यावेत, ही नम्र विनंती.</p>
-      <div class="aher"><b data-en="Your presence is the most precious gift">आपली उपस्थिती हाच मोलाचा आहेर</b><span data-en="Kindly note: aher and gifts will not be accepted.">कृपया आहेर व भेटवस्तू स्वीकारले जाणार नाहीत.</span></div>
     </div>
   </div>
 </section>
@@ -289,16 +288,6 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
   </div>
 </section>
 
-<section class="band" id="gallery" style="padding-top:0">
-  <div class="wrap reveal">
-    <h2 data-en="Moments">आमचे क्षण</h2>
-    <div class="gal" id="gal" tabindex="0" aria-label="Photo gallery">
-      <figure><img src="together.jpg" alt="Tushar and Jyoti" width="1000" height="1499" loading="lazy"><figcaption data-en="For each other">एकमेकांसाठी</figcaption></figure>
-      <figure><img src="couple.jpg" alt="Tushar and Jyoti" width="900" height="1200" loading="lazy"><figcaption data-en="Together">सोबत</figcaption></figure>
-    </div>
-    <div class="btns"><button class="btn alt" id="gp" type="button" aria-label="Previous photo">‹</button><button class="btn alt" id="gn" type="button" aria-label="Next photo">›</button></div>
-  </div>
-</section>
 
 <section class="band" id="countdown" style="padding-top:0">
   <div class="wrap reveal">
@@ -461,11 +450,6 @@ function show(k){for(let i=0;i<k;i++)setTimeout(()=>firework(W*(.2+Math.random()
     st.style.transform=`perspective(900px) rotateY(${dx*14}deg) rotateX(${-dy*10}deg)`},{passive:true});
   addEventListener('deviceorientation',e=>{if(e.gamma==null)return;
     st.style.transform=`perspective(900px) rotateY(${Math.max(-12,Math.min(12,e.gamma/3))}deg) rotateX(${Math.max(-8,Math.min(8,(e.beta-45)/4))}deg)`},{passive:true})}}
-
-/* ---- gallery ---- */
-{const g=$('gal'),go=d=>g.scrollBy({left:d*g.clientWidth,behavior:'smooth'});
-  $('gp').onclick=()=>go(-1);$('gn').onclick=()=>go(1);
-  g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)})}
 
 /* ---- blessings ---- */
 {let n=0;$('bless-btn').onclick=e=>{n++;const r=e.currentTarget.getBoundingClientRect();
