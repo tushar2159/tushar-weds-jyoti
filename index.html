@@ -282,7 +282,7 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
     <svg class="orn" viewBox="0 0 220 22" aria-hidden="true"><path d="M0 11H88M132 11H220" stroke="#e8b84a"/><path d="M110 1l10 10-10 10-10-10z" fill="#e8b84a"/><circle cx="92" cy="11" r="3" fill="#f39a12"/><circle cx="128" cy="11" r="3" fill="#f39a12"/></svg>
     <ol class="jr">
       <li class="done"><span class="dot"></span><div class="ev"><div class="t">15 <small data-en="Nov 2026">नोव्हें. २०२६</small></div><h3 data-en="Engagement">साखरपुडा</h3><p data-en="Krishna Koyna Hall, Nidhal">कृष्णा कोयना हॉल, निढळ</p></div></li>
-      <li><span class="dot"></span><div class="ev h"><div class="t">12:00<small data-en="noon · 21 Dec">दुपारी · २१ डिसें.</small></div><h3 data-en="Haldi ceremony">हळदी समारंभ</h3><p data-en="At the wedding venue.">विवाहस्थळी</p></div></li>
+      <li><span class="dot"></span><div class="ev h"><div class="t">10:00<small data-en="am · 21 Dec">सकाळी · २१ डिसें.</small></div><h3 data-en="Haldi ceremony">हळदी समारंभ</h3><p data-en="At the wedding venue.">विवाहस्थळी</p></div></li>
       <li><span class="dot"></span><div class="ev v"><div class="t">2:43<small data-en="pm · muhurat">दुपारी · शुभमुहूर्त</small></div><h3 data-en="Shubh Vivah">शुभविवाह</h3><p data-en="Please be seated a little before the muhurat.">कृपया मुहूर्तापूर्वी उपस्थित राहावे.</p></div></li>
     </ol>
     <div class="btns"><a class="btn" id="cal" href="#" data-en="Add to Google Calendar">कॅलेंडरमध्ये जोडा</a></div>
@@ -334,7 +334,7 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
       <div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Shetkari+Bhavan+Gondavale+Budruk+Man+Satara" data-en="Open in Google Maps">गूगल मॅपवर पहा</a></div>
     </div>
     <div class="know">
-      <div><h3 data-en="Arrive early">वेळेत यावे</h3><p data-en="Haldi begins at 12 noon; the muhurat is at 2:43 pm sharp.">हळदी दुपारी १२ वाजता; शुभमुहूर्त दुपारी २:४३ वाजता.</p></div>
+      <div><h3 data-en="Arrive early">वेळेत यावे</h3><p data-en="Haldi begins at 10 am; the muhurat is at 2:43 pm sharp.">हळदी सकाळी १० वाजता; शुभमुहूर्त दुपारी २:४३ वाजता.</p></div>
       <div><h3 data-en="Contact">संपर्क</h3><p><span data-side="groom"><a href="tel:+919423033441" style="color:inherit">+91 94230 33441</a> · <span data-en="Katkar family">काटकर परिवार</span></span><span data-side="bride"><a href="tel:+919769058686" style="color:inherit">+91 97690 58686</a> · <span data-en="Phadtare family">फडतरे परिवार</span></span></p></div>
     </div>
   </div>
@@ -471,7 +471,7 @@ const tick=()=>{const d=Math.max(0,T-Date.now())/1000;$('d').textContent=pad(Mat
 tick();setInterval(tick,1000);
 
 /* ---- calendar ---- */
-$('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Tushar & Jyoti — Shubh Vivah')+'&dates=20261221T063000Z/20261221T113000Z&details='+encodeURIComponent('Haldi 12:00 pm, Wedding muhurat 2:43 pm IST')+'&location='+encodeURIComponent('Shetkari Bhavan, Gondavale Bk., Man, Satara');
+$('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Tushar & Jyoti — Shubh Vivah')+'&dates=20261221T043000Z/20261221T113000Z&details='+encodeURIComponent('Haldi 10:00 am, Wedding muhurat 2:43 pm IST')+'&location='+encodeURIComponent('Shetkari Bhavan, Gondavale Bk., Man, Satara');
 
 /* ---- share links ---- */
 const base=location.href.split('#')[0];
