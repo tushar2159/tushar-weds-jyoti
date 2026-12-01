@@ -53,6 +53,7 @@ body.s-bride .pair{flex-direction:column-reverse}body.s-bride #fB{order:-1}
 .cn{margin:0;display:flex;flex-direction:column;align-items:center;font-weight:400;line-height:1.02}
 body.s-bride .cn{flex-direction:column-reverse}
 .cn .w{font:400 clamp(64px,19vw,150px)/1.05 "Tiro Devanagari Marathi",serif;padding:0 .1em;background:linear-gradient(100deg,#8a5a14 15%,#ffe3a1 40%,#fff 50%,#ffe3a1 60%,#8a5a14 85%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px #f39a1255);opacity:0;animation:cine 2.2s cubic-bezier(.2,.7,.2,1) forwards,shine 6s 3s linear infinite}
+:lang(en) .cn .w{font:italic 600 clamp(64px,19vw,150px)/1.05 "Cormorant Garamond",serif}
 .cn .w1{animation-delay:.9s,3.2s}.cn .w2{animation-delay:1.9s,3.2s}
 body.s-bride .cn .w1{animation-delay:1.9s,3.2s}body.s-bride .cn .w2{animation-delay:.9s,3.2s}
 .amp2{font:italic 500 clamp(30px,8vw,56px)/1 "Cormorant Garamond",serif;color:var(--rose);opacity:0;animation:rise 1.2s 1.6s ease-out forwards;margin:.05em 0}
@@ -181,7 +182,8 @@ input,select,textarea{width:100%;font:16px Mukta,sans-serif;padding:12px 14px;bo
 .note{font-size:14px;color:var(--soft);margin-top:12px}
 .share{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-top:24px}
 .share>div{padding:20px;border-radius:18px;border:1px dashed #e8b84a77;background:#ffffff06}
-.share h3{margin:0 0 10px;font-size:20px}
+.share h3{margin:0 0 6px;font-size:20px}
+.share .sl{margin:12px 0 0;color:var(--soft);font-size:14px;font-weight:600}
 .share .btns{margin-top:8px;gap:8px}.share .btn{min-height:44px;padding:0 16px;font-size:15px}
 .toast{position:fixed;bottom:20px;left:50%;translate:-50% 30px;z-index:60;background:var(--gold2);color:#3a0610;padding:10px 18px;border-radius:20px;font-weight:600;opacity:0;transition:.3s;pointer-events:none}
 .toast.on{opacity:1;translate:-50% 0}
@@ -208,8 +210,8 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
   <div class="flare" aria-hidden="true"></div>
   <div class="cine">
     <p class="pre">॥ श्री गणेशाय नमः ॥</p>
-    <div class="cn" role="heading" aria-level="1"><span class="w w1">तुषार</span><span class="amp2">&amp;</span><span class="w w2">ज्योती</span></div>
-    <p class="sub">शुभविवाह <span>·</span> २१ । १२ । २०२६</p>
+    <div class="cn" role="heading" aria-level="1"><span class="w w1" data-en="Tushar">तुषार</span><span class="amp2">&amp;</span><span class="w w2" data-en="Jyoti">ज्योती</span></div>
+    <p class="sub" data-en="Shubh Vivah <span>·</span> 21 · 12 · 2026">शुभविवाह <span>·</span> २१ । १२ । २०२६</p>
   </div>
   <button class="seal" id="open" aria-label="Open the invitation"><b>शुभ</b><span data-en="Tap to open">उघडा</span></button>
 </div>
@@ -346,9 +348,14 @@ footer .diyas{display:flex;justify-content:center;gap:28px;margin-top:20px}
     <p class="lead" data-en="Send the invitation to your family and friends.">आपल्या नातेवाईक व मित्रांना निमंत्रण पाठवा.</p>
 
     <div class="share">
-      <div><h3 data-en="Groom’s side link">वर पक्षाची लिंक</h3><div class="btns"><a class="btn" id="wG" href="#" data-en="Share on WhatsApp">व्हॉट्सॲपवर शेअर</a><button class="btn alt" id="cG" type="button" data-en="Copy link">लिंक कॉपी</button></div></div>
-      <div><h3 data-en="Bride’s side link">वधू पक्षाची लिंक</h3><div class="btns"><a class="btn" id="wB" href="#" data-en="Share on WhatsApp">व्हॉट्सॲपवर शेअर</a><button class="btn alt" id="cB" type="button" data-en="Copy link">लिंक कॉपी</button></div></div>
+      <div><h3 data-en="Groom’s side invitation">वर पक्षाचे निमंत्रण</h3>
+        <p class="sl">मराठी</p><div class="btns"><a class="btn" id="wGm" href="#">व्हॉट्सॲप</a><button class="btn alt" id="cGm" type="button" data-en="Copy message">संदेश कॉपी</button></div>
+        <p class="sl">English</p><div class="btns"><a class="btn" id="wGe" href="#">WhatsApp</a><button class="btn alt" id="cGe" type="button" data-en="Copy message">संदेश कॉपी</button></div></div>
+      <div><h3 data-en="Bride’s side invitation">वधू पक्षाचे निमंत्रण</h3>
+        <p class="sl">मराठी</p><div class="btns"><a class="btn" id="wBm" href="#">व्हॉट्सॲप</a><button class="btn alt" id="cBm" type="button" data-en="Copy message">संदेश कॉपी</button></div>
+        <p class="sl">English</p><div class="btns"><a class="btn" id="wBe" href="#">WhatsApp</a><button class="btn alt" id="cBe" type="button" data-en="Copy message">संदेश कॉपी</button></div></div>
     </div>
+    <p class="note" data-en="The English message opens the site in English; the Marathi one opens it in Marathi.">मराठी संदेशातील लिंक मराठीत आणि English संदेशातील लिंक इंग्रजीत उघडते.</p>
   </div>
 </section>
 <section class="band" id="bless" style="padding-top:0">
@@ -383,15 +390,17 @@ function setSide(s){side=s==='bride'?'bride':'groom';
   document.body.classList.toggle('s-bride',side==='bride');document.body.classList.toggle('s-groom',side==='groom');
   $('bG').setAttribute('aria-pressed',side==='groom');$('bB').setAttribute('aria-pressed',side==='bride');
   $('fG').classList.toggle('me',side==='groom');$('fB').classList.toggle('me',side==='bride');}
-const fromHash=()=>setSide(location.hash.replace('#',''));
-fromHash();addEventListener('hashchange',()=>{if(/^#(bride|groom)$/.test(location.hash))fromHash()});
+const fromHash=()=>{const h=location.hash.replace('#','');setSide(h.split('-')[0]);return h.endsWith('-en')};
+const startEn=fromHash();addEventListener('hashchange',()=>{if(/^#(bride|groom)(-en)?$/.test(location.hash))setLang(fromHash())});
 $('bG').onclick=()=>{try{history.replaceState(null,'','#groom')}catch(e){}setSide('groom');burst(innerWidth/2,40,30)};
 $('bB').onclick=()=>{try{history.replaceState(null,'','#bride')}catch(e){}setSide('bride');burst(innerWidth/2,40,30)};
 
 /* ---- language ---- */
 const nodes=[...document.querySelectorAll('[data-en]')];nodes.forEach(n=>n.dataset.mr=n.innerHTML);
-$('lang').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'mr';
-  nodes.forEach(n=>n.innerHTML=en?n.dataset.en:n.dataset.mr);$('lang').textContent=en?'मराठी':'EN'};
+function setLang(v){en=v;document.documentElement.lang=en?'en':'mr';
+  nodes.forEach(n=>n.innerHTML=en?n.dataset.en:n.dataset.mr);$('lang').textContent=en?'मराठी':'EN'}
+$('lang').onclick=()=>setLang(!en);
+if(startEn)setLang(true);
 
 /* ---- toran ---- */
 {const t=$('toran'),W=1000;t.setAttribute('viewBox',`0 0 ${W} 120`);let s='';
@@ -474,13 +483,15 @@ tick();setInterval(tick,1000);
 $('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Tushar & Jyoti — Shubh Vivah')+'&dates=20261221T043000Z/20261221T113000Z&details='+encodeURIComponent('Haldi 10:00 am, Wedding muhurat 2:43 pm IST')+'&location='+encodeURIComponent('Shetkari Bhavan, Gondavale Bk., Man, Satara');
 
 /* ---- share links ---- */
-const base=location.href.split('#')[0];
-const link=s=>base+'#'+s;
-const wmsg=s=>encodeURIComponent('🙏 सस्नेह नमस्कार 🙏\nआपणास सर्वांना आग्रहाचे निमंत्रण\n\n॥ शुभविवाह ॥\n'+(s==='bride'?'ज्योती ❤ तुषार':'तुषार ❤ ज्योती')+'\nसोमवार, २१ डिसेंबर २०२६ · दुपारी २:४३\nशेतकरी भवन, गोंदवले बु., ता. माण, जि. सातारा\n\nवेळेअभावी व्यक्तिशः भेटून पत्रिका देणे शक्य होत नसल्याने, व्हॉट्सॲप आणि फोन कॉल द्वारे सर्वांना लग्नपत्रिका पाठवत आहोत, तरी आपण सदर निमंत्रण पत्रिकेचा स्वीकार करावा आणि लग्नाला सहकुटुंब सहपरिवार अगत्य येणे करावे. प्रत्यक्ष भेटून जरी निमंत्रण देणे शक्य झाले नाही, तरीही निमंत्रणाचा आग्रह तेवढाच आहे जेवढी तुमच्या आगमनाची उत्सुकता.\n\n*आपण सहपरिवार उपस्थित राहून वधू-वरांना शुभाशीर्वाद द्यावेत, ही नम्र विनंती.*\n\n*आपली उपस्थिती हाच मोलाचा आहेर.*\n*कृपया आहेर व भेटवस्तू स्वीकारले जाणार नाहीत.*\n\nनिमंत्रण पत्रिका पहा 👇\n'+link(s));
-$('wG').href='https://wa.me/?text='+wmsg('groom');$('wB').href='https://wa.me/?text='+wmsg('bride');
+const base='https://tushar2159.github.io/tushar-weds-jyoti/';
+const link=(s,l)=>base+'#'+s+(l==='en'?'-en':'');
+const MSG={
+ mr:s=>'🙏 सस्नेह नमस्कार 🙏\nआपणास सर्वांना आग्रहाचे निमंत्रण\n\n॥ शुभविवाह ॥\n'+(s==='bride'?'ज्योती ❤ तुषार':'तुषार ❤ ज्योती')+'\n\n📅 सोमवार, २१ डिसेंबर २०२६\n🌼 हळदी: सकाळी १० वाजता\n💍 शुभमुहूर्त: दुपारी २ वाजून ४३ मिनिटे\n📍 शेतकरी भवन, गोंदवले बु., ता. माण, जि. सातारा\n\nवेळेअभावी व्यक्तिशः भेटून पत्रिका देणे शक्य होत नसल्याने, व्हॉट्सॲप आणि फोन कॉल द्वारे सर्वांना लग्नपत्रिका पाठवत आहोत, तरी आपण सदर निमंत्रण पत्रिकेचा स्वीकार करावा आणि लग्नाला सहकुटुंब सहपरिवार अगत्य येणे करावे. प्रत्यक्ष भेटून जरी निमंत्रण देणे शक्य झाले नाही, तरीही निमंत्रणाचा आग्रह तेवढाच आहे जेवढी तुमच्या आगमनाची उत्सुकता.\n\n*आपण सहपरिवार उपस्थित राहून वधू-वरांना शुभाशीर्वाद द्यावेत, ही नम्र विनंती.*\n\n*आपली उपस्थिती हाच मोलाचा आहेर.*\n*कृपया आहेर व भेटवस्तू स्वीकारले जाणार नाहीत.*\n\n'+(s==='bride'?'सस्नेह निमंत्रक: समस्त फडतरे परिवार':'सस्नेह निमंत्रक: समस्त काटकर परिवार')+'\n\nनिमंत्रण पत्रिका पहा 👇\n'+link(s,'mr'),
+ en:s=>'🙏 Warm greetings 🙏\nA heartfelt invitation to you all\n\n*Shubh Vivah*\n'+(s==='bride'?'Jyoti ❤ Tushar':'Tushar ❤ Jyoti')+'\n\n📅 Monday, 21 December 2026\n🌼 Haldi: 10:00 am\n💍 Wedding muhurat: 2:43 pm\n📍 Shetkari Bhavan, Gondavale Bk., Tal. Man, Dist. Satara\n\nAs time does not allow us to meet each of you in person to hand over the invitation card, we are sending it to everyone by WhatsApp and phone call. Please accept this invitation and do come to the wedding with your whole family. Even though we could not invite you in person, our invitation is just as heartfelt as our eagerness to welcome you.\n\n*Please be present with your family and bless the bride and groom.*\n\n*Your presence is the most precious gift.*\n*Kindly note: aher and gifts will not be accepted.*\n\n'+(s==='bride'?'With love, the Phadtare family':'With love, the Katkar family')+'\n\nView the invitation 👇\n'+link(s,'en')};
 const toast=m=>{$('toast').textContent=m;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1800)};
-const copy=s=>async()=>{try{await navigator.clipboard.writeText(link(s));toast(en?'Link copied':'लिंक कॉपी झाली')}catch(e){toast(link(s))}};
-$('cG').onclick=copy('groom');$('cB').onclick=copy('bride');
+[['G','groom'],['B','bride']].forEach(([k,sd])=>['m','e'].forEach(l=>{const lg=l==='m'?'mr':'en';
+  $('w'+k+l).href='https://wa.me/?text='+encodeURIComponent(MSG[lg](sd));
+  $('c'+k+l).onclick=async()=>{try{await navigator.clipboard.writeText(MSG[lg](sd));toast(en?'Message copied':'संदेश कॉपी झाला')}catch(e){toast(en?'Could not copy':'कॉपी झाले नाही')}}}));
 }
 </script>
 </body>
