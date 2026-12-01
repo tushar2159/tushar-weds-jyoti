@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#16040c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: royal, festive, glowing — a lagna night at a Maratha palace, reverent but joyful.
    IDEA: a palace gate that opens onto a lamp-lit courtyard; the patrika is a gold-edged scroll inside.
@@ -23,7 +23,7 @@
  --maroon:#7a1020;--gold:#e8b84a;--gold2:#ffe3a1;--gold3:#a8731f;--mari:#f39a12;--rose:#ff6f91;--leaf:#4f9a3a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:radial-gradient(120% 80% at 50% 0,#3a0b1c,var(--bg) 60%) fixed,var(--bg);color:var(--ink);font:17px/1.6 "Mukta","Tiro Devanagari Marathi",sans-serif;overflow-x:clip}
+body{margin:0;background:radial-gradient(120% 80% at 50% 0,#3a0b1c,var(--bg) 60%) fixed,var(--bg);color:var(--ink);font:17px/1.6 "Poppins","Tiro Devanagari Marathi",sans-serif;overflow-x:clip}
 body.lock{overflow:hidden}
 .mr,h2,h3,.big{font-family:"Tiro Devanagari Marathi","Cormorant Garamond",serif;font-weight:400}
 :lang(en) h2,:lang(en) h3,:lang(en) .big{font-family:"Cormorant Garamond",serif;font-weight:600}
@@ -65,12 +65,12 @@ body.s-bride .cn .w1{animation-delay:1.9s,3.2s}body.s-bride .cn .w2{animation-de
 .seal{position:relative;z-index:3;width:132px;height:132px;border-radius:50%;border:0;cursor:pointer;
  background:radial-gradient(circle at 38% 32%,#d33a4c,#8a1022 55%,#5a0a17);color:var(--gold2);
  box-shadow:0 0 0 6px #e8b84a,0 0 0 9px #5a0a17,0 0 50px 10px #f39a1288,0 14px 30px #000c;transition:.6s}
-.seal b{display:block;font:400 34px/1 "Tiro Devanagari Marathi",serif}.seal span{display:block;font:600 13px Mukta,sans-serif;margin-top:6px;letter-spacing:.02em}
+.seal b{display:block;font:400 34px/1 "Tiro Devanagari Marathi",serif}.seal span{display:block;font:600 13px Poppins,sans-serif;margin-top:6px;letter-spacing:.02em}
 .seal:focus-visible{outline:3px solid var(--gold2);outline-offset:10px}
 @keyframes pulse{50%{box-shadow:0 0 0 6px #e8b84a,0 0 0 9px #5a0a17,0 0 80px 22px #f39a12aa,0 14px 30px #000c}}
 /* ---------- top bar ---------- */
 .bar{position:fixed;top:10px;left:50%;translate:-50% 0;z-index:30;display:flex;gap:6px;padding:5px;border-radius:30px;background:#1a050ccc;backdrop-filter:blur(10px);border:1px solid #e8b84a66;box-shadow:0 8px 30px #0008;max-width:calc(100vw - 16px)}
-.bar button{min-height:40px;padding:0 14px;border-radius:22px;border:0;background:transparent;color:var(--soft);font:600 15px Mukta,sans-serif;cursor:pointer;white-space:nowrap}
+.bar button{min-height:40px;padding:0 14px;border-radius:22px;border:0;background:transparent;color:var(--soft);font:600 15px Poppins,sans-serif;cursor:pointer;white-space:nowrap}
 .bar button[aria-pressed=true]{background:linear-gradient(135deg,var(--gold2),var(--gold) 50%,var(--gold3));color:#3a0610}
 .bar .lg{border-left:1px solid #e8b84a55;border-radius:0 22px 22px 0}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--mari);outline-offset:2px}
@@ -126,10 +126,10 @@ h2{font-size:clamp(32px,6.4vw,50px);line-height:1.1;margin:0 0 .3em;color:var(--
 .ev::before{content:"";position:absolute;inset:-40% -40% auto auto;width:180px;height:180px;border-radius:50%;background:radial-gradient(var(--glow,#f39a12),#0000 70%);opacity:.35}
 .ev.h{--glow:#ffd21a}.ev.v{--glow:#ff6f91}
 .ev .t{font:600 clamp(44px,9vw,60px)/1 "Cormorant Garamond",serif;color:var(--gold2);white-space:nowrap}
-.ev .t small{font:600 15px Mukta,sans-serif;color:var(--soft);margin-left:8px}
+.ev .t small{font:600 15px Poppins,sans-serif;color:var(--soft);margin-left:8px}
 .ev h3{margin:10px 0 2px;font-size:26px;color:var(--ink)}.ev p{margin:0;color:var(--soft)}
 .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:26px;background:linear-gradient(135deg,var(--gold2),var(--gold) 45%,var(--gold3));color:#3a0610;text-decoration:none;font:600 16px Mukta,sans-serif;border:0;cursor:pointer;box-shadow:0 8px 24px -8px #f39a12aa;transition:transform .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:26px;background:linear-gradient(135deg,var(--gold2),var(--gold) 45%,var(--gold3));color:#3a0610;text-decoration:none;font:600 16px Poppins,sans-serif;border:0;cursor:pointer;box-shadow:0 8px 24px -8px #f39a12aa;transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}.btn.alt{background:transparent;color:var(--gold2);border:1px solid var(--gold);box-shadow:none}
 /* personal note */
 .letter{max-width:640px;margin:auto;padding:clamp(30px,6vw,48px) clamp(20px,5vw,44px);border-radius:22px;background:linear-gradient(160deg,#2b0a15ee,#1a050cee);border:1px solid #e8b84a66;box-shadow:0 30px 60px -30px #000;text-align:center}
@@ -178,7 +178,7 @@ h2{font-size:clamp(32px,6.4vw,50px);line-height:1.1;margin:0 0 .3em;color:var(--
 /* form */
 form{display:grid;gap:12px;max-width:470px;margin:26px auto 0;text-align:start}
 label{font-weight:600;font-size:15px;color:var(--gold2)}
-input,select,textarea{width:100%;font:16px Mukta,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid #e8b84a88;background:#1a050c;color:var(--ink);min-height:48px}
+input,select,textarea{width:100%;font:16px Poppins,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid #e8b84a88;background:#1a050c;color:var(--ink);min-height:48px}
 .note{font-size:14px;color:var(--soft);margin-top:12px}
 .share{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-top:24px}
 .share>div{padding:20px;border-radius:18px;border:1px dashed #e8b84a77;background:#ffffff06}
